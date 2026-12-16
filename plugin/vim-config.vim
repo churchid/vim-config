@@ -2,8 +2,9 @@
 " Colorscheme
 if has('gui_running')
 	set background=light
-	colorscheme kimbie-dark
+	"colorscheme kimbie-dark
 	"colorscheme solarized8_high
+        colorscheme rosepine_dawn
 	if(has('win32'))
 		set gfn=Hack:h10:cANSI
 	elseif(has('macunix'))
@@ -15,13 +16,14 @@ if has('gui_running')
 	set lines=50
 	set columns=133
 else
-	colorscheme kimbie-dark
+	colorscheme rosepine_dawn
 	set termguicolors
 endif
 augroup EnactLightlineConfig
 	autocmd!
-	"let g:lightline = { 'colorscheme': 'rosepine_dawn' }
-	autocmd VimEnter * let g:lightline = { 'colorscheme': 'kimbie_dark' }
+
+	"autocmd VimEnter * let g:lightline = { 'colorscheme': 'kimbie_dark' }
+	autocmd VimEnter * let g:lightline = { 'colorscheme': 'rosepine_dawn' }
 		\ | call lightline#init()
 		\ | call lightline#update()
 augroup END
@@ -42,8 +44,11 @@ map <S-F4> :lprev<C-m>
 map <F5> :Explore<C-m>
 map <S-F5> :Sexplore<C-m>
 map <F9> :BC<C-m>
+map <S-F9> :tabclose<C-m>
 map <F11> :bp<C-m>
 map <F12> :bn<C-m>
+map <S-F12> :tabnext<C-m>
+map <S-F11> :tabprevious<C-m>
 
 " Support for stripping ANSI color codes from text
 command! StripAnsi execute "keeppatterns %s/\\%x1b\\[[0-9;]*m//ge" | normal! ``
