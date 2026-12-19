@@ -95,6 +95,7 @@ set wrap
 " Selection behavior
 behave xterm               " vs. mswin behavior
 set selectmode=mouse       " auto-start with mouse drags only
+set incsearch              " use incremental search option
 
 " Printing options
 set printoptions=syntax:no
