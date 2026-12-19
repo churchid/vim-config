@@ -88,7 +88,8 @@ set hls
 
 " Line wrapping preferences
 " Prefix for wrapped lines
-set sbr=↳\ 
+set showbreak=↳\ 
+set breakindent
 set wrap
 
 " Selection behavior
